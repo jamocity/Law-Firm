@@ -1,0 +1,56 @@
+body {
+  font-family: 'Inter', sans-serif;
+  padding-top: 70px; /* tighter, cleaner */
+}
+
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero {
+  min-height: calc(100vh - 70px); /* subtract navbar height */
+  padding-top: 10px;
+  padding-bottom: 40px;
+}
+
+
+.hero-title {
+  font-size: 3rem;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-stats strong {
+  font-size: 1.5rem;
+}
+
+.service-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  height: 100%;
+}
+
+.cta-section {
+  background: #0b1c2d;
+  padding: 80px 0;
+}
+
+.footer {
+  background: #0b1c2d;
+}
+
+.about-text {
+  max-width: 700px;
+}
+@media (min-width: 992px) {
+  .hero {
+    padding-top: 24px;
+  }
+}
+
